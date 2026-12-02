@@ -303,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0175-combine-two-tables) |
 | [0183-customers-who-never-order](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0197-rising-temperature) |
+| [1757-recyclable-and-low-fat-products](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/1757-recyclable-and-low-fat-products) |
 ## Prefix Sum
 |  |
 | ------- |
