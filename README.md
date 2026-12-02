@@ -308,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0595-big-countries) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/1141-user-activity-for-the-past-30-days-i) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1683-invalid-tweets](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/1757-recyclable-and-low-fat-products) |
 ## Prefix Sum
