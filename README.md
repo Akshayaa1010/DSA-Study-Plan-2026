@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0326-power-of-three) |
 | [0523-continuous-subarray-sum](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0523-continuous-subarray-sum) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0010-regular-expression-matching) |
 | [0045-jump-game-ii](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0045-jump-game-ii) |
+| [0070-climbing-stairs](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0097-interleaving-string) |
 | [0119-pascals-triangle-ii](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0120-triangle) |
@@ -347,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0881-boats-to-save-people) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
