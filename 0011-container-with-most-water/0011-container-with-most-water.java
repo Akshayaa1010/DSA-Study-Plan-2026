@@ -6,17 +6,14 @@ class Solution {
             int h=Math.min(height[l],height[r]);
             int a=w*h;
             max=Math.max(a,max);
-            if(height[l]<height[r]){
-                l++;
-            }else{
-                r--;
-            }
-
-            
+        
+        if(height[l]<height[r]){
+            l++;
+        }else{
+            r--;
+        }
         }
         return max;
-        
-
         
     }
 }
