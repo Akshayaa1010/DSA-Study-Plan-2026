@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0212-word-search-ii) |
 | [0268-missing-number](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0283-move-zeroes) |
 | [0376-wiggle-subsequence](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0376-wiggle-subsequence) |
 | [0475-heaters](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0485-max-consecutive-ones) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0283-move-zeroes) |
 | [0475-heaters](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0475-heaters) |
 | [0541-reverse-string-ii](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Akshayaa1010/DSA-Study-Plan-2026/tree/master/0557-reverse-words-in-a-string-iii) |
